@@ -71,12 +71,12 @@
 ```text
  VARUN1128@github  ~  status
  ─────────────────────────────────────────────
- public repos ........ 132
+ public repos ........ 135
  followers ........... 24
- stars earned ........ 60
- top languages ....... TypeScript (28) · Python (23) · Jupyter Notebook (10)
+ stars earned ........ 58
+ top languages ....... TypeScript (28) · Python (22) · Jupyter Notebook (10)
  recent commits ...... 0 (last ~90 days of public events)
- last synced ......... 2026-12-28 05:40 UTC
+ last synced ......... 2026-12-28 15:59 UTC
 ```
 <!--STATS:END-->
 
@@ -217,12 +217,12 @@ sequenceDiagram
 <!--REPOS:START-->
 | Repository | Language | ⭐ | Last push |
 |:--|:--|:-:|:--|
+| [**qing-porcelain-meihua**](https://github.com/VARUN1128/qing-porcelain-meihua)<br/><sub>Refined light theme inspired by blue-and-white Qing porcelain and winter plum blossoms (meihua), with warm rice-paper backgrounds, deep cobalt blue accents, subtle ink-gray borders, soft blossom-pink highlights, and delicate CSS-animated SVG wallpapers.</sub> | - | 0 | 2026-12-28 |
+| [**kyoto-midnight-shrine**](https://github.com/VARUN1128/kyoto-midnight-shrine)<br/><sub>Cozy rainy-night dark theme inspired by midnight Kyoto shrines, with warm amber lantern accents, soft sakura highlights, and CSS-animated SVG wallpapers of falling rain, puddle ripples, flickering lanterns, and drifting sakura petals.</sub> | - | 0 | 2026-12-28 |
+| [**abyssal-bioluminescence**](https://github.com/VARUN1128/abyssal-bioluminescence)<br/><sub>Deep-sea bioluminescent dark theme with aqua, coral-pink, and violet accents, paired with CSS-animated SVG wallpapers of glowing swimming jellyfish, swaying caustic rays, and drifting marine snow.</sub> | - | 0 | 2026-12-28 |
 | [**two-of-us**](https://github.com/VARUN1128/two-of-us)<br/><sub></sub> | TypeScript | 0 | 2026-11-21 |
 | [**nest-fold**](https://github.com/VARUN1128/nest-fold)<br/><sub></sub> | TypeScript | 0 | 2026-11-17 |
 | [**varun-haridas**](https://github.com/VARUN1128/varun-haridas)<br/><sub></sub> | TypeScript | 0 | 2026-11-15 |
-| [**onit-survey**](https://github.com/VARUN1128/onit-survey)<br/><sub></sub> | TypeScript | 0 | 2026-11-14 |
-| [**ezer**](https://github.com/VARUN1128/ezer)<br/><sub></sub> | TypeScript | 0 | 2026-11-13 |
-| [**fine-jar**](https://github.com/VARUN1128/fine-jar)<br/><sub></sub> | TypeScript | 1 | 2026-11-09 |
 <!--REPOS:END-->
 
 ## `~/achievements` &nbsp;unlocked
@@ -257,10 +257,10 @@ sequenceDiagram
 
 <!--GRAPH:START-->
 ```text
- >_ 128 contributions in the last year (incl. 71 private)
+ >_ 134 contributions in the last year (incl. 71 private)
 
  Sun ·▒··░········░░░·░·····░·░·······░·····░░····█░······
- Mon ··········░·········░··░░····░··░····░···············
+ Mon ··········░·········░··░░····░··░····░··············▒
  Tue ·······░·░········░··░·········░········░░·········· 
  Wed ·······░····░·········░············░······░········· 
  Thu ░············░·░··········░·················░░░····· 
